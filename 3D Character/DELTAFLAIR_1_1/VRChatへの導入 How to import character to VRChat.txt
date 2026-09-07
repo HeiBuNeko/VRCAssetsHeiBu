@@ -1,0 +1,28 @@
+この度はオリジナル3Dモデル【デルタフレア】をお買い上げ頂きありがとうございます。
+
+
+・VRChatへ導入する場合
+【！Creator Companion対応】
+【 Vrchat Creator Companionにて新規アバタープロジェクトを作成し、インポートしてください。 】
+
+Unity package fileをインポートし、PrefabをHierarchyにドラッグアンドドロップしてください。
+lilToon_1.4.0を使用、同梱済みです。
+
+
+・モデル仕様
+
+Triangles : 91491
+BlendShapes :226
+表情用132 / 素体38 / その他24 / MMD32
+
+・UnityPackageで設定済みの内容
+
+Layers,Expressions
+PhysBone 
+lilToon_1.4.0
+VRC Avatar Descriptor
+
+
+-------------------------
+VERMILION GROUP
+VERMILION.SUP@outlook.com

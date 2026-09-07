@@ -1,0 +1,51 @@
+【利用規約】
+本モデルはUVライセンスで公開されています。
+本モデルでは基礎条項に加え、個別条項をもとに以下の行為を許可します。
+
+・個人の商用利用の許可
+・法人の商用利用の許可
+・配布、販売時のデータ流用の許可
+・成人向け表現（性的表現）の許可
+・成人向け表現（暴力表現）の許可
+
+規約全文は下記URLを参照してください。
+https://uv-license.com/ja/uvl
+
+
+よく頂く規約のご質問につきまして、回答を記載させていただきます。
+
+・本モデルの一部を用いた改変を許可します。
+・テクスチャ、3Dモデルの改変を許可します。
+・モデルイメージを損なってしまう可能性のある表現を許可します。
+
+・モデル自体または一部データを含め販売、再配布を禁じます。
+・本モデル「素体」の一部メッシュ・ウェイトデータを流用して制作した「専用/対応衣装」の販売を許可します。
+本データ付属衣装や髪型からの流用は禁止となりますのでご注意ください。
+
+
+
+
+【Terms of Use】
+This model is released UV License.
+In addition to the basic terms, this model permits the following actions based on the individual terms.
+
+ALLOW
+(Personal Commercial Use)PCU
+(Corporate Commercial Use)CCU
+(Diversion of Model Data)DMD (!)
+(For Adults, Sexual Expressions Use)SEU
+(For Adults, Violence Expressions Use)VEU
+
+For the full text of the rules, please refer to the following URL.
+https://uv-license.com/ja/uvl
+
+The following are answers to some of the most frequently asked questions about the Terms.
+
+・Permission is granted to use and modify any part of this model.
+・You are allowed to modify the textures and 3D models.
+・Permission to use expressions that may damage the model image.
+
+・Selling or redistributing the model itself or any part of the data is prohibited. (!)
+
+・Sales of "special/costumes" created by using some of the mesh and weight data of this model's "prime body" are permitted.
+Please note that it is prohibited to use any of the included costumes or hairstyles.
